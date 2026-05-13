@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pethub"
+version = "1.0.0"
+description = "A comprehensive pet community management service."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+    { name = "Zachary" }
+]
+dependencies = [
+    "asgiref==3.8.1",
+    "Django==5.2.1",
+    "sqlparse==0.5.3",
+    "tzdata==2025.2"
+]
+
+[project.scripts]
+start = "python pethub.py runserver"
